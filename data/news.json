@@ -1,16 +1,16 @@
 {
  "schema_version": 2,
- "updated": "2026-12-17T21:15:42.533253+00:00",
+ "updated": "2026-12-18T00:43:18.009350+00:00",
  "sources": {
   "CISA KEV": "ok (catalogue)",
   "BleepingComputer": "ok (15)",
   "The Hacker News": "ok (50)",
   "Krebs on Security": "ok (10)",
   "SecurityWeek": "ok (10)",
-  "The Record": "ok (5)",
+  "The Record": "failed: HTTPError",
   "Dark Reading": "ok (50)",
   "DataBreaches.net": "ok (10)",
-  "Hackread": "ok (10)",
+  "Hackread": "failed: ParseError",
   "Security Affairs": "ok (10)",
   "CyberScoop": "ok (10)",
   "Help Net Security": "ok (10)",
@@ -25,12 +25,12 @@
   "CISA News": "ok (10)",
   "NCSC UK": "ok (20)",
   "CERT/CC Vulnerability Notes": "ok (15)",
-  "Microsoft Security Response Center": "ok (5888)",
+  "Microsoft Security Response Center": "ok (5897)",
   "Cisco Security Advisories": "ok (50)",
   "Fortinet PSIRT": "ok (50)",
   "Palo Alto Advisories": "ok (25)",
   "Ubuntu Security Notices": "ok (10)",
-  "Chrome Releases": "ok (25)",
+  "Chrome Releases": "failed: HTTPError",
   "Google Project Zero": "ok (10)",
   "Google Threat Intelligence": "failed: ParseError",
   "Microsoft Security Blog": "ok (10)",
@@ -74,6 +74,138 @@
  "ai": "0 new, 12 failed via github:openai/gpt-4o-mini (JSONDecodeError)",
  "items": [
   {
+   "id": "70685b3754767e70",
+   "title": "U.S. CISA adds Barracuda, Drupal and Ping Identity PingAM flaws to its Known Exploited Vulnerabilities catalog",
+   "url": "https://securityaffairs.com/205827/hacking/u-s-cisa-adds-barracuda-drupal-and-ping-identity-pingam-flaws-to-its-known-exploited-vulnerabilities-catalog.html",
+   "summary": "U.S. Cybersecurity and Infrastructure Security Agency (CISA) adds Barracuda, Drupal and Ping Identity PingAM flaws to its Known Exploited Vulnerabilities catalog. The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added the following flaws to its Known Exploited…",
+   "source": "Security Affairs",
+   "category": "exploit",
+   "date": "2026-12-17T23:40:52+00:00",
+   "cves": [],
+   "first_seen": "2026-12-17T23:40:52+00:00",
+   "also_in": [],
+   "seen_count": 1,
+   "brief_tries": 1
+  },
+  {
+   "id": "60eecbf2d5b02663",
+   "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+   "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+   "summary": "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable.",
+   "source": "GitHub Security Blog",
+   "category": "threat",
+   "date": "2026-12-17T23:34:10+00:00",
+   "cves": [],
+   "first_seen": "2026-12-17T23:34:10+00:00",
+   "also_in": [],
+   "seen_count": 1,
+   "brief_tries": 1
+  },
+  {
+   "id": "3101a052be741207",
+   "title": "Russian man gets 100 months in prison for role in oil and gas hacking conspiracy",
+   "url": "https://cyberscoop.com/russian-access-broker-artem-revenskii-100-months-prison-sector16-scada/",
+   "summary": "A 31-year-old Russian man was sentenced to 100 months in prison for conspiring with a Russian government-sponsored hacking group to attack oil and gas infrastructure in the United States and Europe, and for a scheme that used stolen credit card numbers and identities to book…",
+   "source": "CyberScoop",
+   "category": "threat",
+   "date": "2026-12-17T23:20:14+00:00",
+   "cves": [],
+   "first_seen": "2026-12-17T23:20:14+00:00",
+   "also_in": [],
+   "seen_count": 1,
+   "brief_tries": 1
+  },
+  {
+   "id": "7a3207e799806a9a",
+   "title": "Switzerland Indicted Two Russian Nationals in 8Base Ransomware Investigation; They Admitted to Crimes",
+   "url": "https://databreaches.net/2026/12/17/switzerland-indicted-two-russian-nationals-in-8base-ransomware-investigation-they-admitted-to-crimes/",
+   "summary": "The 420 reports: An international cybercrime investigation spanning Switzerland, Thailand, the United States and several other countries has reached a significant legal milestone. Swiss federal prosecutors have formally charged two Russian nationals suspected of belonging to…",
+   "source": "DataBreaches.net",
+   "category": "ransomware",
+   "date": "2026-12-17T23:02:46+00:00",
+   "cves": [],
+   "first_seen": "2026-12-17T23:02:46+00:00",
+   "also_in": [],
+   "seen_count": 1,
+   "brief_tries": 1
+  },
+  {
+   "id": "45b9ec9960f02c63",
+   "title": "Abbott Suffers 14M+ Data Breach & Class 1 Device Recall",
+   "url": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
+   "summary": "The healthcare giant is juggling cyber incidents across two separate divisions, which affect millions.",
+   "source": "Dark Reading",
+   "category": "breach",
+   "date": "2026-12-17T22:35:32+00:00",
+   "cves": [],
+   "first_seen": "2026-12-17T22:35:32+00:00",
+   "also_in": [],
+   "seen_count": 1,
+   "brief_tries": 1
+  },
+  {
+   "id": "7325a112d70c9af1",
+   "title": "Justice Department confirms cyberattack amid NemesIIS exploit wave",
+   "url": "https://www.scworld.com/news/justice-department-confirms-cyberattack-amid-nemesiis-exploit-wave",
+   "summary": "The DOJ confirms an attack on a legacy communications system amid AI-assisted NemesIIS exploitation.",
+   "source": "SC Media",
+   "category": "exploit",
+   "date": "2026-12-17T21:58:19+00:00",
+   "cves": [],
+   "first_seen": "2026-12-17T21:58:19+00:00",
+   "also_in": [
+    {
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/"
+    }
+   ],
+   "seen_count": 2,
+   "badge": "Corroborated",
+   "brief_tries": 1
+  },
+  {
+   "id": "ba6e2dae7a9b7b7e",
+   "title": "The rise of open-weight artificial intelligence models",
+   "url": "https://www.scworld.com/brief/the-rise-of-open-weight-artificial-intelligence-models",
+   "summary": "As reported by IT Pro, open-weight artificial intelligence models are emerging as a significant alternative to proprietary systems offered by major technology companies.",
+   "source": "SC Media",
+   "category": "threat",
+   "date": "2026-12-17T21:36:05+00:00",
+   "cves": [],
+   "first_seen": "2026-12-17T21:36:05+00:00",
+   "also_in": [],
+   "seen_count": 1,
+   "brief_tries": 1
+  },
+  {
+   "id": "166f2de1005adfa4",
+   "title": "What We Missed: Chinese Code Found in Air Force's Platform One",
+   "url": "https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one",
+   "summary": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a major breach at HashiCorp and a new warning from Microsoft regarding AI safety.",
+   "source": "Dark Reading",
+   "category": "threat",
+   "date": "2026-12-17T21:30:07+00:00",
+   "cves": [],
+   "first_seen": "2026-12-17T21:30:07+00:00",
+   "also_in": [],
+   "seen_count": 1,
+   "brief_tries": 1
+  },
+  {
+   "id": "0c6ccb3ec7624d7b",
+   "title": "How Project Hyenas found a missing reference in ksmbd",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/",
+   "summary": "Microsoft researchers used Project Hyenas to identify and validate a use-after-free vulnerability in the Linux kernel's SMB server.",
+   "source": "Microsoft Security Blog",
+   "category": "vuln",
+   "date": "2026-12-17T21:07:16+00:00",
+   "cves": [],
+   "first_seen": "2026-12-17T21:07:16+00:00",
+   "also_in": [],
+   "seen_count": 1,
+   "brief_tries": 1
+  },
+  {
    "id": "8f39e8fca37b434b",
    "title": "Vulnerabilities in nginx Affecting Cisco Products: November 2026",
    "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20nginx%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1",
@@ -96,10 +228,10 @@
    "category": "threat",
    "date": "2026-12-17T20:49:23+00:00",
    "cves": [],
+   "brief_tries": 2,
    "first_seen": "2026-12-17T20:49:23+00:00",
    "also_in": [],
-   "seen_count": 1,
-   "brief_tries": 1
+   "seen_count": 1
   },
   {
    "id": "03ae1b5cd9473d93",
@@ -110,10 +242,10 @@
    "category": "breach",
    "date": "2026-12-17T20:19:23+00:00",
    "cves": [],
+   "brief_tries": 2,
    "first_seen": "2026-12-17T20:19:23+00:00",
    "also_in": [],
-   "seen_count": 1,
-   "brief_tries": 1
+   "seen_count": 1
   },
   {
    "id": "abc6c2fe5d52cfc4",
@@ -124,10 +256,10 @@
    "category": "exploit",
    "date": "2026-12-17T19:48:21+00:00",
    "cves": [],
+   "brief_tries": 2,
    "first_seen": "2026-12-17T19:48:21+00:00",
    "also_in": [],
-   "seen_count": 1,
-   "brief_tries": 1
+   "seen_count": 1
   },
   {
    "id": "f470eb3c180ca410",
@@ -138,10 +270,10 @@
    "category": "vuln",
    "date": "2026-12-17T19:43:20+00:00",
    "cves": [],
+   "brief_tries": 1,
    "first_seen": "2026-12-16T16:00:00+00:00",
    "also_in": [],
-   "seen_count": 1,
-   "brief_tries": 1
+   "seen_count": 1
   },
   {
    "id": "6ced31b4e431bab6",
@@ -152,10 +284,10 @@
    "category": "threat",
    "date": "2026-12-17T19:41:41+00:00",
    "cves": [],
+   "brief_tries": 1,
    "first_seen": "2026-12-17T19:41:41+00:00",
    "also_in": [],
-   "seen_count": 1,
-   "brief_tries": 1
+   "seen_count": 1
   },
   {
    "id": "c88e1e9568059fdc",
@@ -166,10 +298,10 @@
    "category": "threat",
    "date": "2026-12-17T19:37:28+00:00",
    "cves": [],
+   "brief_tries": 1,
    "first_seen": "2026-12-17T19:37:28+00:00",
    "also_in": [],
-   "seen_count": 1,
-   "brief_tries": 1
+   "seen_count": 1
   },
   {
    "id": "06bbc34dee48f38c",
@@ -194,10 +326,10 @@
    "category": "threat",
    "date": "2026-12-17T19:24:00+00:00",
    "cves": [],
+   "brief_tries": 1,
    "first_seen": "2026-12-17T19:24:00+00:00",
    "also_in": [],
-   "seen_count": 1,
-   "brief_tries": 1
+   "seen_count": 1
   },
   {
    "id": "f743e2a9e982c985",
@@ -208,10 +340,10 @@
    "category": "threat",
    "date": "2026-12-17T19:00:00+00:00",
    "cves": [],
+   "brief_tries": 1,
    "first_seen": "2026-12-17T19:00:00+00:00",
    "also_in": [],
-   "seen_count": 1,
-   "brief_tries": 1
+   "seen_count": 1
   },
   {
    "id": "dc804eb1f524e344",
@@ -222,10 +354,10 @@
    "category": "vuln",
    "date": "2026-12-17T18:55:47+00:00",
    "cves": [],
+   "brief_tries": 1,
    "first_seen": "2026-12-17T18:55:47+00:00",
    "also_in": [],
-   "seen_count": 1,
-   "brief_tries": 1
+   "seen_count": 1
   },
   {
    "id": "d259de5a3402e23c",
@@ -242,6 +374,21 @@
    "brief_tries": 1
   },
   {
+   "id": "ee230d00ea653760",
+   "title": "medusalocker claims attack on Goods And Services Network Gstn",
+   "url": "https://www.ransomware.live/group/medusalocker",
+   "summary": "Listed on a ransomware group's leak site (IN). This is the group's claim and is not independently verified.",
+   "source": "ransomware.live",
+   "category": "ransomware",
+   "badge": "Dark web listing",
+   "group": "medusalocker",
+   "date": "2026-12-17T18:48:45.736414+00:00",
+   "cves": [],
+   "first_seen": "2026-12-17T18:48:45.736414+00:00",
+   "also_in": [],
+   "seen_count": 1
+  },
+  {
    "id": "1f016bd4d8b27df1",
    "title": "PHP Security Updates Resolve Critical Code Execution Vulnerabilities",
    "url": "https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/",
@@ -250,10 +397,10 @@
    "category": "patch",
    "date": "2026-12-17T18:35:51+00:00",
    "cves": [],
+   "brief_tries": 1,
    "first_seen": "2026-12-17T18:35:51+00:00",
    "also_in": [],
-   "seen_count": 1,
-   "brief_tries": 1
+   "seen_count": 1
   },
   {
    "id": "1fb003b9e78fd3a0",
@@ -265,6 +412,51 @@
    "date": "2026-12-17T17:45:00+00:00",
    "cves": [],
    "first_seen": "2026-12-17T17:45:00+00:00",
+   "also_in": [],
+   "seen_count": 1
+  },
+  {
+   "id": "d5ef6b1246890e65",
+   "title": "lockbit5 claims attack on lonsmith.com",
+   "url": "https://www.ransomware.live/group/lockbit5",
+   "summary": "Listed on a ransomware group's leak site (GB). This is the group's claim and is not independently verified.",
+   "source": "ransomware.live",
+   "category": "ransomware",
+   "badge": "Dark web listing",
+   "group": "lockbit5",
+   "date": "2026-12-17T17:43:19.286480+00:00",
+   "cves": [],
+   "first_seen": "2026-12-17T17:43:19.286480+00:00",
+   "also_in": [],
+   "seen_count": 1
+  },
+  {
+   "id": "6770adb7b850b332",
+   "title": "lockbit5 claims attack on mommyhappy.com",
+   "url": "https://www.ransomware.live/group/lockbit5",
+   "summary": "Listed on a ransomware group's leak site. This is the group's claim and is not independently verified.",
+   "source": "ransomware.live",
+   "category": "ransomware",
+   "badge": "Dark web listing",
+   "group": "lockbit5",
+   "date": "2026-12-17T17:42:39.210512+00:00",
+   "cves": [],
+   "first_seen": "2026-12-17T17:42:39.210512+00:00",
+   "also_in": [],
+   "seen_count": 1
+  },
+  {
+   "id": "2c800d7742e89243",
+   "title": "lockbit5 claims attack on aumund.com",
+   "url": "https://www.ransomware.live/group/lockbit5",
+   "summary": "Listed on a ransomware group's leak site (DE). This is the group's claim and is not independently verified.",
+   "source": "ransomware.live",
+   "category": "ransomware",
+   "badge": "Dark web listing",
+   "group": "lockbit5",
+   "date": "2026-12-17T17:41:16.126977+00:00",
+   "cves": [],
+   "first_seen": "2026-12-17T17:41:16.126977+00:00",
    "also_in": [],
    "seen_count": 1
   },
@@ -321,6 +513,21 @@
    "seen_count": 1
   },
   {
+   "id": "ce65f28fa755d588",
+   "title": "Aoqin claims attack on Union Gap School District",
+   "url": "https://www.ransomware.live/group/Aoqin",
+   "summary": "Listed on a ransomware group's leak site (US). This is the group's claim and is not independently verified.",
+   "source": "ransomware.live",
+   "category": "ransomware",
+   "badge": "Dark web listing",
+   "group": "Aoqin",
+   "date": "2026-12-17T17:20:39.235799+00:00",
+   "cves": [],
+   "first_seen": "2026-12-17T17:20:39.235799+00:00",
+   "also_in": [],
+   "seen_count": 1
+  },
+  {
    "id": "6d5b2019d1d13d9c",
    "title": "Hostelworld confirms data breach exposing guest booking information",
    "url": "https://www.scworld.com/brief/hostelworld-confirms-data-breach-exposing-guest-booking-information",
@@ -343,6 +550,19 @@
    "date": "2026-12-17T17:11:21+00:00",
    "cves": [],
    "first_seen": "2026-12-17T17:11:21+00:00",
+   "also_in": [],
+   "seen_count": 1
+  },
+  {
+   "id": "ceb4b73933b45236",
+   "title": "USN-9881-1: talloc vulnerability",
+   "url": "https://ubuntu.com/security/notices/USN-9881-1",
+   "summary": "Andrew Bartlett discovered that talloc incorrectly handled large element counts in its array allocation functions, which could result in a smaller buffer being allocated than requested. An attacker could possibly use this issue to cause a program using talloc to crash,…",
+   "source": "Ubuntu Security Notices",
+   "category": "patch",
+   "date": "2026-12-17T17:10:23+00:00",
+   "cves": [],
+   "first_seen": "2026-12-17T17:10:23+00:00",
    "also_in": [],
    "seen_count": 1
   },
@@ -508,6 +728,205 @@
    "also_in": [],
    "seen_count": 1,
    "brief_tries": 1
+  },
+  {
+   "id": "3f11a0aeda25d0e8",
+   "title": "CVE-2026-109489 Microsoft Entra ID Elevation of Privilege Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-109489",
+   "summary": "Reliance on untrusted inputs in a security decision in Microsoft Entra ID allows an authorized attacker to elevate privileges over a network.",
+   "source": "Microsoft Security Response Center",
+   "category": "patch",
+   "date": "2026-12-17T16:00:00+00:00",
+   "cves": [
+    "CVE-2026-109489"
+   ],
+   "first_seen": "2026-12-17T16:00:00+00:00",
+   "also_in": [],
+   "seen_count": 1,
+   "cve_detail": {
+    "CVE-2026-109489": {
+     "epss": 0.0,
+     "kev": false,
+     "kev_date": null,
+     "cvss": null,
+     "ssvc": "Track"
+    }
+   },
+   "ssvc": "Track",
+   "epss": 0.0,
+   "exploitation": "none"
+  },
+  {
+   "id": "52577de29ebff89a",
+   "title": "CVE-2026-122186 Microsoft Dataverse Elevation of Privilege Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122186",
+   "summary": "Improper neutralization of special elements used in an sql command ('sql injection') in Microsoft Dataverse allows an unauthorized attacker to elevate privileges over a network.",
+   "source": "Microsoft Security Response Center",
+   "category": "patch",
+   "date": "2026-12-17T16:00:00+00:00",
+   "cves": [
+    "CVE-2026-122186"
+   ],
+   "first_seen": "2026-12-17T16:00:00+00:00",
+   "also_in": [],
+   "seen_count": 1,
+   "cve_detail": {
+    "CVE-2026-122186": {
+     "epss": 0.0,
+     "kev": false,
+     "kev_date": null,
+     "cvss": null,
+     "ssvc": "Track"
+    }
+   },
+   "ssvc": "Track",
+   "epss": 0.0,
+   "exploitation": "none"
+  },
+  {
+   "id": "2c7323d10abeca17",
+   "title": "CVE-2026-124115 M365 Copilot Information Disclosure Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124115",
+   "summary": "Improper neutralization of special elements in M365 Copilot allows an unauthorized attacker to disclose information over a network.",
+   "source": "Microsoft Security Response Center",
+   "category": "patch",
+   "date": "2026-12-17T16:00:00+00:00",
+   "cves": [
+    "CVE-2026-124115"
+   ],
+   "first_seen": "2026-12-17T16:00:00+00:00",
+   "also_in": [
+    {
+     "source": "Microsoft Security Response Center",
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124132"
+    },
+    {
+     "source": "Microsoft Security Response Center",
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125457"
+    }
+   ],
+   "seen_count": 3,
+   "badge": "Corroborated",
+   "cve_detail": {
+    "CVE-2026-124115": {
+     "epss": 0.0,
+     "kev": false,
+     "kev_date": null,
+     "cvss": null,
+     "ssvc": "Track"
+    }
+   },
+   "ssvc": "Track",
+   "epss": 0.0,
+   "exploitation": "none"
+  },
+  {
+   "id": "b5592cfd7d13fa5d",
+   "title": "CVE-2026-116716 Azure AI Foundry Information Disclosure Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-116716",
+   "summary": "Missing authorization in Azure AI Foundry allows an unauthorized attacker to disclose information over a network.",
+   "source": "Microsoft Security Response Center",
+   "category": "patch",
+   "date": "2026-12-17T16:00:00+00:00",
+   "cves": [
+    "CVE-2026-116716"
+   ],
+   "first_seen": "2026-12-17T16:00:00+00:00",
+   "also_in": [],
+   "seen_count": 1,
+   "cve_detail": {
+    "CVE-2026-116716": {
+     "epss": 0.0,
+     "kev": false,
+     "kev_date": null,
+     "cvss": null,
+     "ssvc": "Track"
+    }
+   },
+   "ssvc": "Track",
+   "epss": 0.0,
+   "exploitation": "none"
+  },
+  {
+   "id": "2ae5c33204ca87cd",
+   "title": "CVE-2026-125148 Microsoft Purview Elevation of Privilege Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125148",
+   "summary": "Authentication bypass by spoofing in Microsoft Purview allows an unauthorized attacker to elevate privileges over a network.",
+   "source": "Microsoft Security Response Center",
+   "category": "patch",
+   "date": "2026-12-17T16:00:00+00:00",
+   "cves": [
+    "CVE-2026-125148"
+   ],
+   "first_seen": "2026-12-17T16:00:00+00:00",
+   "also_in": [],
+   "seen_count": 1,
+   "cve_detail": {
+    "CVE-2026-125148": {
+     "epss": 0.0,
+     "kev": false,
+     "kev_date": null,
+     "cvss": null,
+     "ssvc": "Track"
+    }
+   },
+   "ssvc": "Track",
+   "epss": 0.0,
+   "exploitation": "none"
+  },
+  {
+   "id": "bd99ae879e5d1690",
+   "title": "CVE-2026-139928 Microsoft Exchange Online Spoofing Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139928",
+   "summary": "Insufficient verification of data authenticity in Microsoft Exchange Online allows an unauthorized attacker to perform spoofing over a network.",
+   "source": "Microsoft Security Response Center",
+   "category": "patch",
+   "date": "2026-12-17T16:00:00+00:00",
+   "cves": [
+    "CVE-2026-139928"
+   ],
+   "first_seen": "2026-12-17T16:00:00+00:00",
+   "also_in": [],
+   "seen_count": 1,
+   "cve_detail": {
+    "CVE-2026-139928": {
+     "epss": 0.0,
+     "kev": false,
+     "kev_date": null,
+     "cvss": null,
+     "ssvc": "Track"
+    }
+   },
+   "ssvc": "Track",
+   "epss": 0.0,
+   "exploitation": "none"
+  },
+  {
+   "id": "86e697f51644772f",
+   "title": "CVE-2026-136560 Azure Synapse Spoofing Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-136560",
+   "summary": "Improper neutralization of input during web page generation ('cross-site scripting') in Azure Synapse allows an unauthorized attacker to perform spoofing over a network.",
+   "source": "Microsoft Security Response Center",
+   "category": "patch",
+   "date": "2026-12-17T16:00:00+00:00",
+   "cves": [
+    "CVE-2026-136560"
+   ],
+   "first_seen": "2026-12-17T16:00:00+00:00",
+   "also_in": [],
+   "seen_count": 1,
+   "cve_detail": {
+    "CVE-2026-136560": {
+     "epss": 0.0,
+     "kev": false,
+     "kev_date": null,
+     "cvss": null,
+     "ssvc": "Track"
+    }
+   },
+   "ssvc": "Track",
+   "epss": 0.0,
+   "exploitation": "none"
   },
   {
    "id": "7bca85f1fdf749c9",
@@ -1314,6 +1733,328 @@
    "date": "2026-12-17T12:53:04.849348+00:00",
    "cves": [],
    "first_seen": "2026-12-17T12:53:04.849348+00:00",
+   "also_in": [],
+   "seen_count": 1
+  },
+  {
+   "id": "ea192d81222fb65a",
+   "title": "McGraw Hill: 21,273,739 records in the DeHashed index",
+   "url": "https://dehashed.com/",
+   "summary": "Breach catalogue entry: 21,273,739 records, listed Apr 2026. DeHashed holds the searchable records; this site stores the metadata only.",
+   "source": "DeHashed",
+   "category": "breach",
+   "badge": "Breach catalogue",
+   "date": "2026-12-17T12:42:13.663541+00:00",
+   "cves": [],
+   "first_seen": "2026-11-08T05:22:05.606118+00:00",
+   "also_in": [],
+   "seen_count": 1
+  },
+  {
+   "id": "594b4d233a9ea11e",
+   "title": "CarGurus.com: 26,326,362 records in the DeHashed index",
+   "url": "https://dehashed.com/",
+   "summary": "Breach catalogue entry: 26,326,362 records, listed Feb 2026. DeHashed holds the searchable records; this site stores the metadata only.",
+   "source": "DeHashed",
+   "category": "breach",
+   "badge": "Breach catalogue",
+   "date": "2026-12-17T12:42:13.663541+00:00",
+   "cves": [],
+   "first_seen": "2026-11-08T05:22:05.606118+00:00",
+   "also_in": [],
+   "seen_count": 1
+  },
+  {
+   "id": "80bb9916f750dedd",
+   "title": "Odido: 15,058,063 records in the DeHashed index",
+   "url": "https://dehashed.com/",
+   "summary": "Breach catalogue entry: 15,058,063 records, listed Feb 2026. DeHashed holds the searchable records; this site stores the metadata only.",
+   "source": "DeHashed",
+   "category": "breach",
+   "badge": "Breach catalogue",
+   "date": "2026-12-17T12:42:13.663541+00:00",
+   "cves": [],
+   "first_seen": "2026-11-08T05:22:05.606118+00:00",
+   "also_in": [],
+   "seen_count": 1
+  },
+  {
+   "id": "0ecde22c04a470b8",
+   "title": "PaneraBread.com: 9,189,762 records in the DeHashed index",
+   "url": "https://dehashed.com/",
+   "summary": "Breach catalogue entry: 9,189,762 records, listed Jan 2026. DeHashed holds the searchable records; this site stores the metadata only.",
+   "source": "DeHashed",
+   "category": "breach",
+   "badge": "Breach catalogue",
+   "date": "2026-12-17T12:42:13.663541+00:00",
+   "cves": [],
+   "first_seen": "2026-11-08T05:22:05.606118+00:00",
+   "also_in": [],
+   "seen_count": 1
+  },
+  {
+   "id": "1be6b236c49fd49b",
+   "title": "Instagram: 17,017,038 records in the DeHashed index",
+   "url": "https://dehashed.com/",
+   "summary": "Breach catalogue entry: 17,017,038 records, listed Jan 2026. DeHashed holds the searchable records; this site stores the metadata only.",
+   "source": "DeHashed",
+   "category": "breach",
+   "badge": "Breach catalogue",
+   "date": "2026-12-17T12:42:13.663541+00:00",
+   "cves": [],
+   "first_seen": "2026-11-08T05:22:05.606118+00:00",
+   "also_in": [],
+   "seen_count": 1
+  },
+  {
+   "id": "36618eebd9639158",
+   "title": "SoundCloud: 29,892,460 records in the DeHashed index",
+   "url": "https://dehashed.com/",
+   "summary": "Breach catalogue entry: 29,892,460 records, listed Dec 2025. DeHashed holds the searchable records; this site stores the metadata only.",
+   "source": "DeHashed",
+   "category": "breach",
+   "badge": "Breach catalogue",
+   "date": "2026-12-17T12:42:13.663541+00:00",
+   "cves": [],
+   "first_seen": "2026-11-08T05:22:05.606118+00:00",
+   "also_in": [],
+   "seen_count": 1
+  },
+  {
+   "id": "bc19616b086e5989",
+   "title": "cocacolaep.com: 13,370,207 records in the Leak-Lookup index",
+   "url": "https://leak-lookup.com/",
+   "summary": "Breach catalogue entry: 13,370,207 records, listed Jun 2026. Leak-Lookup holds the searchable records; this site stores the metadata only.",
+   "source": "Leak-Lookup",
+   "category": "breach",
+   "badge": "Breach catalogue",
+   "date": "2026-12-17T12:42:13.570481+00:00",
+   "cves": [],
+   "first_seen": "2026-11-08T05:22:05.353389+00:00",
+   "also_in": [],
+   "seen_count": 1
+  },
+  {
+   "id": "606d53923f4c9019",
+   "title": "urssaf.fr: 689,415 records in the Leak-Lookup index",
+   "url": "https://leak-lookup.com/",
+   "summary": "Breach catalogue entry: 689,415 records, listed Jun 2026. Leak-Lookup holds the searchable records; this site stores the metadata only.",
+   "source": "Leak-Lookup",
+   "category": "breach",
+   "badge": "Breach catalogue",
+   "date": "2026-12-17T12:42:13.570481+00:00",
+   "cves": [],
+   "first_seen": "2026-11-08T05:22:05.353389+00:00",
+   "also_in": [],
+   "seen_count": 1
+  },
+  {
+   "id": "90b594e9b4c76d5c",
+   "title": "sisacloud.com: 992,887 records in the Leak-Lookup index",
+   "url": "https://leak-lookup.com/",
+   "summary": "Breach catalogue entry: 992,887 records, listed Jun 2026. Leak-Lookup holds the searchable records; this site stores the metadata only.",
+   "source": "Leak-Lookup",
+   "category": "breach",
+   "badge": "Breach catalogue",
+   "date": "2026-12-17T12:42:13.570481+00:00",
+   "cves": [],
+   "first_seen": "2026-11-08T05:22:05.353389+00:00",
+   "also_in": [],
+   "seen_count": 1
+  },
+  {
+   "id": "b0c469036c8f8c41",
+   "title": "discoverycraft.de: 262 records in the Leak-Lookup index",
+   "url": "https://leak-lookup.com/",
+   "summary": "Breach catalogue entry: 262 records, listed May 2026. Leak-Lookup holds the searchable records; this site stores the metadata only.",
+   "source": "Leak-Lookup",
+   "category": "breach",
+   "badge": "Breach catalogue",
+   "date": "2026-12-17T12:42:13.570481+00:00",
+   "cves": [],
+   "first_seen": "2026-11-08T05:22:05.353389+00:00",
+   "also_in": [],
+   "seen_count": 1
+  },
+  {
+   "id": "74208a7acb26dbbb",
+   "title": "minedisney.com: 48,268 records in the Leak-Lookup index",
+   "url": "https://leak-lookup.com/",
+   "summary": "Breach catalogue entry: 48,268 records, listed May 2026. Leak-Lookup holds the searchable records; this site stores the metadata only.",
+   "source": "Leak-Lookup",
+   "category": "breach",
+   "badge": "Breach catalogue",
+   "date": "2026-12-17T12:42:13.570481+00:00",
+   "cves": [],
+   "first_seen": "2026-11-08T05:22:05.353389+00:00",
+   "also_in": [],
+   "seen_count": 1
+  },
+  {
+   "id": "506b0b188be54fee",
+   "title": "quickkitty.com: 1,312,764 records in the BreachDirectory index",
+   "url": "https://breachdirectory.org/",
+   "summary": "Breach catalogue entry: 1,312,764 records, listed Mar 2025. BreachDirectory holds the searchable records; this site stores the metadata only.",
+   "source": "BreachDirectory",
+   "category": "breach",
+   "badge": "Breach catalogue",
+   "date": "2026-12-17T12:42:13.550687+00:00",
+   "cves": [],
+   "first_seen": "2026-11-08T05:22:05.387572+00:00",
+   "also_in": [],
+   "seen_count": 1
+  },
+  {
+   "id": "0605d9432b66f404",
+   "title": "germandonerkebab.com: 166,930 records in the BreachDirectory index",
+   "url": "https://breachdirectory.org/",
+   "summary": "Breach catalogue entry: 166,930 records, listed Mar 2025. BreachDirectory holds the searchable records; this site stores the metadata only.",
+   "source": "BreachDirectory",
+   "category": "breach",
+   "badge": "Breach catalogue",
+   "date": "2026-12-17T12:42:13.550687+00:00",
+   "cves": [],
+   "first_seen": "2026-11-08T05:22:05.387572+00:00",
+   "also_in": [],
+   "seen_count": 1
+  },
+  {
+   "id": "349f9013bb8b6e4a",
+   "title": "lensdeal.com: 115,093 records in the BreachDirectory index",
+   "url": "https://breachdirectory.org/",
+   "summary": "Breach catalogue entry: 115,093 records, listed Mar 2025. BreachDirectory holds the searchable records; this site stores the metadata only.",
+   "source": "BreachDirectory",
+   "category": "breach",
+   "badge": "Breach catalogue",
+   "date": "2026-12-17T12:42:13.550687+00:00",
+   "cves": [],
+   "first_seen": "2026-11-08T05:22:05.387572+00:00",
+   "also_in": [],
+   "seen_count": 1
+  },
+  {
+   "id": "e25396af911d2368",
+   "title": "poincampus.com: 89,306 records in the BreachDirectory index",
+   "url": "https://breachdirectory.org/",
+   "summary": "Breach catalogue entry: 89,306 records, listed Mar 2025. BreachDirectory holds the searchable records; this site stores the metadata only.",
+   "source": "BreachDirectory",
+   "category": "breach",
+   "badge": "Breach catalogue",
+   "date": "2026-12-17T12:42:13.550687+00:00",
+   "cves": [],
+   "first_seen": "2026-11-08T05:22:05.387572+00:00",
+   "also_in": [],
+   "seen_count": 1
+  },
+  {
+   "id": "2ff978abd6712dff",
+   "title": "se.com: 52,861 records in the BreachDirectory index",
+   "url": "https://breachdirectory.org/",
+   "summary": "Breach catalogue entry: 52,861 records, listed Mar 2025. BreachDirectory holds the searchable records; this site stores the metadata only.",
+   "source": "BreachDirectory",
+   "category": "breach",
+   "badge": "Breach catalogue",
+   "date": "2026-12-17T12:42:13.550687+00:00",
+   "cves": [],
+   "first_seen": "2026-11-08T05:22:05.387572+00:00",
+   "also_in": [],
+   "seen_count": 1
+  },
+  {
+   "id": "e2a80984c014f211",
+   "title": "books24.gr: 43,851 records in the BreachDirectory index",
+   "url": "https://breachdirectory.org/",
+   "summary": "Breach catalogue entry: 43,851 records, listed Mar 2025. BreachDirectory holds the searchable records; this site stores the metadata only.",
+   "source": "BreachDirectory",
+   "category": "breach",
+   "badge": "Breach catalogue",
+   "date": "2026-12-17T12:42:13.550687+00:00",
+   "cves": [],
+   "first_seen": "2026-11-08T05:22:05.387572+00:00",
+   "also_in": [],
+   "seen_count": 1
+  },
+  {
+   "id": "b997dafa2d8fa046",
+   "title": "http://bbgpoint.com: record count not stated in the Snusbase index",
+   "url": "https://snusbase.com/",
+   "summary": "Breach catalogue entry: record count not stated, gaming sector, listed Dec 2020. Snusbase holds the searchable records; this site stores the metadata only.",
+   "source": "Snusbase",
+   "category": "breach",
+   "badge": "Breach catalogue",
+   "date": "2026-12-17T12:42:13.329098+00:00",
+   "cves": [],
+   "first_seen": "2026-11-08T05:22:05.206104+00:00",
+   "also_in": [],
+   "seen_count": 1
+  },
+  {
+   "id": "4c4ff139d55aa58e",
+   "title": "http://deepsearch.onion: 1,694 records in the Snusbase index",
+   "url": "https://snusbase.com/",
+   "summary": "Breach catalogue entry: 1,694 records, hacking sector, listed Dec 2020. Snusbase holds the searchable records; this site stores the metadata only.",
+   "source": "Snusbase",
+   "category": "breach",
+   "badge": "Breach catalogue",
+   "date": "2026-12-17T12:42:13.329098+00:00",
+   "cves": [],
+   "first_seen": "2026-11-08T05:22:05.206104+00:00",
+   "also_in": [],
+   "seen_count": 1
+  },
+  {
+   "id": "0dd7237b7194007f",
+   "title": "http://koeitecmoeurope.com: record count not stated in the Snusbase index",
+   "url": "https://snusbase.com/",
+   "summary": "Breach catalogue entry: record count not stated, gaming sector, listed Dec 2020. Snusbase holds the searchable records; this site stores the metadata only.",
+   "source": "Snusbase",
+   "category": "breach",
+   "badge": "Breach catalogue",
+   "date": "2026-12-17T12:42:13.329098+00:00",
+   "cves": [],
+   "first_seen": "2026-11-08T05:22:05.206104+00:00",
+   "also_in": [],
+   "seen_count": 1
+  },
+  {
+   "id": "ea93f55bed1a3d2b",
+   "title": "http://sonicbirds.com: record count not stated in the Snusbase index",
+   "url": "https://snusbase.com/",
+   "summary": "Breach catalogue entry: record count not stated, booking sector, listed Dec 2020. Snusbase holds the searchable records; this site stores the metadata only.",
+   "source": "Snusbase",
+   "category": "breach",
+   "badge": "Breach catalogue",
+   "date": "2026-12-17T12:42:13.329098+00:00",
+   "cves": [],
+   "first_seen": "2026-11-08T05:22:05.206104+00:00",
+   "also_in": [],
+   "seen_count": 1
+  },
+  {
+   "id": "02f91575b8cd5eab",
+   "title": "http://peatix.com: record count not stated in the Snusbase index",
+   "url": "https://snusbase.com/",
+   "summary": "Breach catalogue entry: record count not stated, events sector, listed Nov 2020. Snusbase holds the searchable records; this site stores the metadata only.",
+   "source": "Snusbase",
+   "category": "breach",
+   "badge": "Breach catalogue",
+   "date": "2026-12-17T12:42:13.329098+00:00",
+   "cves": [],
+   "first_seen": "2026-11-08T05:22:05.206104+00:00",
+   "also_in": [],
+   "seen_count": 1
+  },
+  {
+   "id": "627b2553f5b8e456",
+   "title": "http://animaljam.com: record count not stated in the Snusbase index",
+   "url": "https://snusbase.com/",
+   "summary": "Breach catalogue entry: record count not stated, gaming sector, listed Oct 2020. Snusbase holds the searchable records; this site stores the metadata only.",
+   "source": "Snusbase",
+   "category": "breach",
+   "badge": "Breach catalogue",
+   "date": "2026-12-17T12:42:13.329098+00:00",
+   "cves": [],
+   "first_seen": "2026-11-08T05:22:05.206104+00:00",
    "also_in": [],
    "seen_count": 1
   },
@@ -2167,6 +2908,7 @@
     "CVE-2026-151754"
    ],
    "first_seen": "2026-12-17T12:00:00+00:00",
+   "kev": true,
    "also_in": [
     {
      "source": "Security Affairs",
@@ -2209,8 +2951,7 @@
    },
    "ssvc": "Act",
    "epss": 0.0115,
-   "exploitation": "active",
-   "kev": true
+   "exploitation": "active"
   },
   {
    "id": "bb877131d17d087f",
@@ -2290,27 +3031,27 @@
    "id": "cbc26c00e41a1c54",
    "title": "Oxford Instruments Imaris Viewer",
    "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02",
-   "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code. The following versions of Oxford Instruments Imaris Viewer are affected: Imaris Viewer <=11.01 (CVE-2026-1234, CVE-2026-12345) CVSS…",
+   "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code. The following versions of Oxford Instruments Imaris Viewer are affected: Imaris Viewer <=11.01 (CVE-2026-155310, CVE-2026-155311)…",
    "source": "CISA Advisories",
    "category": "exploit",
    "date": "2026-12-17T12:00:00+00:00",
    "cves": [
-    "CVE-2026-1234",
-    "CVE-2026-12345"
+    "CVE-2026-155310",
+    "CVE-2026-155311"
    ],
    "first_seen": "2026-12-17T12:00:00+00:00",
    "also_in": [],
    "seen_count": 1,
    "cve_detail": {
-    "CVE-2026-1234": {
+    "CVE-2026-155310": {
      "epss": 0.0,
      "kev": false,
      "kev_date": null,
      "cvss": null,
      "ssvc": "Track"
     },
-    "CVE-2026-12345": {
-     "epss": 0.0036,
+    "CVE-2026-155311": {
+     "epss": 0.0,
      "kev": false,
      "kev_date": null,
      "cvss": null,
@@ -2318,7 +3059,7 @@
     }
    },
    "ssvc": "Track",
-   "epss": 0.0036,
+   "epss": 0.0,
    "exploitation": "none"
   },
   {
@@ -2580,328 +3321,6 @@
    "date": "2026-12-17T09:25:03+00:00",
    "cves": [],
    "first_seen": "2026-12-17T09:25:03+00:00",
-   "also_in": [],
-   "seen_count": 1
-  },
-  {
-   "id": "ea192d81222fb65a",
-   "title": "McGraw Hill: 21,273,739 records in the DeHashed index",
-   "url": "https://dehashed.com/",
-   "summary": "Breach catalogue entry: 21,273,739 records, listed Apr 2026. DeHashed holds the searchable records; this site stores the metadata only.",
-   "source": "DeHashed",
-   "category": "breach",
-   "badge": "Breach catalogue",
-   "date": "2026-12-17T09:14:41.718477+00:00",
-   "cves": [],
-   "first_seen": "2026-11-08T05:22:05.606118+00:00",
-   "also_in": [],
-   "seen_count": 1
-  },
-  {
-   "id": "594b4d233a9ea11e",
-   "title": "CarGurus.com: 26,326,362 records in the DeHashed index",
-   "url": "https://dehashed.com/",
-   "summary": "Breach catalogue entry: 26,326,362 records, listed Feb 2026. DeHashed holds the searchable records; this site stores the metadata only.",
-   "source": "DeHashed",
-   "category": "breach",
-   "badge": "Breach catalogue",
-   "date": "2026-12-17T09:14:41.718477+00:00",
-   "cves": [],
-   "first_seen": "2026-11-08T05:22:05.606118+00:00",
-   "also_in": [],
-   "seen_count": 1
-  },
-  {
-   "id": "80bb9916f750dedd",
-   "title": "Odido: 15,058,063 records in the DeHashed index",
-   "url": "https://dehashed.com/",
-   "summary": "Breach catalogue entry: 15,058,063 records, listed Feb 2026. DeHashed holds the searchable records; this site stores the metadata only.",
-   "source": "DeHashed",
-   "category": "breach",
-   "badge": "Breach catalogue",
-   "date": "2026-12-17T09:14:41.718477+00:00",
-   "cves": [],
-   "first_seen": "2026-11-08T05:22:05.606118+00:00",
-   "also_in": [],
-   "seen_count": 1
-  },
-  {
-   "id": "0ecde22c04a470b8",
-   "title": "PaneraBread.com: 9,189,762 records in the DeHashed index",
-   "url": "https://dehashed.com/",
-   "summary": "Breach catalogue entry: 9,189,762 records, listed Jan 2026. DeHashed holds the searchable records; this site stores the metadata only.",
-   "source": "DeHashed",
-   "category": "breach",
-   "badge": "Breach catalogue",
-   "date": "2026-12-17T09:14:41.718477+00:00",
-   "cves": [],
-   "first_seen": "2026-11-08T05:22:05.606118+00:00",
-   "also_in": [],
-   "seen_count": 1
-  },
-  {
-   "id": "1be6b236c49fd49b",
-   "title": "Instagram: 17,017,038 records in the DeHashed index",
-   "url": "https://dehashed.com/",
-   "summary": "Breach catalogue entry: 17,017,038 records, listed Jan 2026. DeHashed holds the searchable records; this site stores the metadata only.",
-   "source": "DeHashed",
-   "category": "breach",
-   "badge": "Breach catalogue",
-   "date": "2026-12-17T09:14:41.718477+00:00",
-   "cves": [],
-   "first_seen": "2026-11-08T05:22:05.606118+00:00",
-   "also_in": [],
-   "seen_count": 1
-  },
-  {
-   "id": "36618eebd9639158",
-   "title": "SoundCloud: 29,892,460 records in the DeHashed index",
-   "url": "https://dehashed.com/",
-   "summary": "Breach catalogue entry: 29,892,460 records, listed Dec 2025. DeHashed holds the searchable records; this site stores the metadata only.",
-   "source": "DeHashed",
-   "category": "breach",
-   "badge": "Breach catalogue",
-   "date": "2026-12-17T09:14:41.718477+00:00",
-   "cves": [],
-   "first_seen": "2026-11-08T05:22:05.606118+00:00",
-   "also_in": [],
-   "seen_count": 1
-  },
-  {
-   "id": "bc19616b086e5989",
-   "title": "cocacolaep.com: 13,370,207 records in the Leak-Lookup index",
-   "url": "https://leak-lookup.com/",
-   "summary": "Breach catalogue entry: 13,370,207 records, listed Jun 2026. Leak-Lookup holds the searchable records; this site stores the metadata only.",
-   "source": "Leak-Lookup",
-   "category": "breach",
-   "badge": "Breach catalogue",
-   "date": "2026-12-17T09:14:41.481955+00:00",
-   "cves": [],
-   "first_seen": "2026-11-08T05:22:05.353389+00:00",
-   "also_in": [],
-   "seen_count": 1
-  },
-  {
-   "id": "606d53923f4c9019",
-   "title": "urssaf.fr: 689,415 records in the Leak-Lookup index",
-   "url": "https://leak-lookup.com/",
-   "summary": "Breach catalogue entry: 689,415 records, listed Jun 2026. Leak-Lookup holds the searchable records; this site stores the metadata only.",
-   "source": "Leak-Lookup",
-   "category": "breach",
-   "badge": "Breach catalogue",
-   "date": "2026-12-17T09:14:41.481955+00:00",
-   "cves": [],
-   "first_seen": "2026-11-08T05:22:05.353389+00:00",
-   "also_in": [],
-   "seen_count": 1
-  },
-  {
-   "id": "90b594e9b4c76d5c",
-   "title": "sisacloud.com: 992,887 records in the Leak-Lookup index",
-   "url": "https://leak-lookup.com/",
-   "summary": "Breach catalogue entry: 992,887 records, listed Jun 2026. Leak-Lookup holds the searchable records; this site stores the metadata only.",
-   "source": "Leak-Lookup",
-   "category": "breach",
-   "badge": "Breach catalogue",
-   "date": "2026-12-17T09:14:41.481955+00:00",
-   "cves": [],
-   "first_seen": "2026-11-08T05:22:05.353389+00:00",
-   "also_in": [],
-   "seen_count": 1
-  },
-  {
-   "id": "b0c469036c8f8c41",
-   "title": "discoverycraft.de: 262 records in the Leak-Lookup index",
-   "url": "https://leak-lookup.com/",
-   "summary": "Breach catalogue entry: 262 records, listed May 2026. Leak-Lookup holds the searchable records; this site stores the metadata only.",
-   "source": "Leak-Lookup",
-   "category": "breach",
-   "badge": "Breach catalogue",
-   "date": "2026-12-17T09:14:41.481955+00:00",
-   "cves": [],
-   "first_seen": "2026-11-08T05:22:05.353389+00:00",
-   "also_in": [],
-   "seen_count": 1
-  },
-  {
-   "id": "74208a7acb26dbbb",
-   "title": "minedisney.com: 48,268 records in the Leak-Lookup index",
-   "url": "https://leak-lookup.com/",
-   "summary": "Breach catalogue entry: 48,268 records, listed May 2026. Leak-Lookup holds the searchable records; this site stores the metadata only.",
-   "source": "Leak-Lookup",
-   "category": "breach",
-   "badge": "Breach catalogue",
-   "date": "2026-12-17T09:14:41.481955+00:00",
-   "cves": [],
-   "first_seen": "2026-11-08T05:22:05.353389+00:00",
-   "also_in": [],
-   "seen_count": 1
-  },
-  {
-   "id": "506b0b188be54fee",
-   "title": "quickkitty.com: 1,312,764 records in the BreachDirectory index",
-   "url": "https://breachdirectory.org/",
-   "summary": "Breach catalogue entry: 1,312,764 records, listed Mar 2025. BreachDirectory holds the searchable records; this site stores the metadata only.",
-   "source": "BreachDirectory",
-   "category": "breach",
-   "badge": "Breach catalogue",
-   "date": "2026-12-17T09:14:41.443896+00:00",
-   "cves": [],
-   "first_seen": "2026-11-08T05:22:05.387572+00:00",
-   "also_in": [],
-   "seen_count": 1
-  },
-  {
-   "id": "0605d9432b66f404",
-   "title": "germandonerkebab.com: 166,930 records in the BreachDirectory index",
-   "url": "https://breachdirectory.org/",
-   "summary": "Breach catalogue entry: 166,930 records, listed Mar 2025. BreachDirectory holds the searchable records; this site stores the metadata only.",
-   "source": "BreachDirectory",
-   "category": "breach",
-   "badge": "Breach catalogue",
-   "date": "2026-12-17T09:14:41.443896+00:00",
-   "cves": [],
-   "first_seen": "2026-11-08T05:22:05.387572+00:00",
-   "also_in": [],
-   "seen_count": 1
-  },
-  {
-   "id": "349f9013bb8b6e4a",
-   "title": "lensdeal.com: 115,093 records in the BreachDirectory index",
-   "url": "https://breachdirectory.org/",
-   "summary": "Breach catalogue entry: 115,093 records, listed Mar 2025. BreachDirectory holds the searchable records; this site stores the metadata only.",
-   "source": "BreachDirectory",
-   "category": "breach",
-   "badge": "Breach catalogue",
-   "date": "2026-12-17T09:14:41.443896+00:00",
-   "cves": [],
-   "first_seen": "2026-11-08T05:22:05.387572+00:00",
-   "also_in": [],
-   "seen_count": 1
-  },
-  {
-   "id": "e25396af911d2368",
-   "title": "poincampus.com: 89,306 records in the BreachDirectory index",
-   "url": "https://breachdirectory.org/",
-   "summary": "Breach catalogue entry: 89,306 records, listed Mar 2025. BreachDirectory holds the searchable records; this site stores the metadata only.",
-   "source": "BreachDirectory",
-   "category": "breach",
-   "badge": "Breach catalogue",
-   "date": "2026-12-17T09:14:41.443896+00:00",
-   "cves": [],
-   "first_seen": "2026-11-08T05:22:05.387572+00:00",
-   "also_in": [],
-   "seen_count": 1
-  },
-  {
-   "id": "2ff978abd6712dff",
-   "title": "se.com: 52,861 records in the BreachDirectory index",
-   "url": "https://breachdirectory.org/",
-   "summary": "Breach catalogue entry: 52,861 records, listed Mar 2025. BreachDirectory holds the searchable records; this site stores the metadata only.",
-   "source": "BreachDirectory",
-   "category": "breach",
-   "badge": "Breach catalogue",
-   "date": "2026-12-17T09:14:41.443896+00:00",
-   "cves": [],
-   "first_seen": "2026-11-08T05:22:05.387572+00:00",
-   "also_in": [],
-   "seen_count": 1
-  },
-  {
-   "id": "e2a80984c014f211",
-   "title": "books24.gr: 43,851 records in the BreachDirectory index",
-   "url": "https://breachdirectory.org/",
-   "summary": "Breach catalogue entry: 43,851 records, listed Mar 2025. BreachDirectory holds the searchable records; this site stores the metadata only.",
-   "source": "BreachDirectory",
-   "category": "breach",
-   "badge": "Breach catalogue",
-   "date": "2026-12-17T09:14:41.443896+00:00",
-   "cves": [],
-   "first_seen": "2026-11-08T05:22:05.387572+00:00",
-   "also_in": [],
-   "seen_count": 1
-  },
-  {
-   "id": "b997dafa2d8fa046",
-   "title": "http://bbgpoint.com: record count not stated in the Snusbase index",
-   "url": "https://snusbase.com/",
-   "summary": "Breach catalogue entry: record count not stated, gaming sector, listed Dec 2020. Snusbase holds the searchable records; this site stores the metadata only.",
-   "source": "Snusbase",
-   "category": "breach",
-   "badge": "Breach catalogue",
-   "date": "2026-12-17T09:14:41.320416+00:00",
-   "cves": [],
-   "first_seen": "2026-11-08T05:22:05.206104+00:00",
-   "also_in": [],
-   "seen_count": 1
-  },
-  {
-   "id": "4c4ff139d55aa58e",
-   "title": "http://deepsearch.onion: 1,694 records in the Snusbase index",
-   "url": "https://snusbase.com/",
-   "summary": "Breach catalogue entry: 1,694 records, hacking sector, listed Dec 2020. Snusbase holds the searchable records; this site stores the metadata only.",
-   "source": "Snusbase",
-   "category": "breach",
-   "badge": "Breach catalogue",
-   "date": "2026-12-17T09:14:41.320416+00:00",
-   "cves": [],
-   "first_seen": "2026-11-08T05:22:05.206104+00:00",
-   "also_in": [],
-   "seen_count": 1
-  },
-  {
-   "id": "0dd7237b7194007f",
-   "title": "http://koeitecmoeurope.com: record count not stated in the Snusbase index",
-   "url": "https://snusbase.com/",
-   "summary": "Breach catalogue entry: record count not stated, gaming sector, listed Dec 2020. Snusbase holds the searchable records; this site stores the metadata only.",
-   "source": "Snusbase",
-   "category": "breach",
-   "badge": "Breach catalogue",
-   "date": "2026-12-17T09:14:41.320416+00:00",
-   "cves": [],
-   "first_seen": "2026-11-08T05:22:05.206104+00:00",
-   "also_in": [],
-   "seen_count": 1
-  },
-  {
-   "id": "ea93f55bed1a3d2b",
-   "title": "http://sonicbirds.com: record count not stated in the Snusbase index",
-   "url": "https://snusbase.com/",
-   "summary": "Breach catalogue entry: record count not stated, booking sector, listed Dec 2020. Snusbase holds the searchable records; this site stores the metadata only.",
-   "source": "Snusbase",
-   "category": "breach",
-   "badge": "Breach catalogue",
-   "date": "2026-12-17T09:14:41.320416+00:00",
-   "cves": [],
-   "first_seen": "2026-11-08T05:22:05.206104+00:00",
-   "also_in": [],
-   "seen_count": 1
-  },
-  {
-   "id": "02f91575b8cd5eab",
-   "title": "http://peatix.com: record count not stated in the Snusbase index",
-   "url": "https://snusbase.com/",
-   "summary": "Breach catalogue entry: record count not stated, events sector, listed Nov 2020. Snusbase holds the searchable records; this site stores the metadata only.",
-   "source": "Snusbase",
-   "category": "breach",
-   "badge": "Breach catalogue",
-   "date": "2026-12-17T09:14:41.320416+00:00",
-   "cves": [],
-   "first_seen": "2026-11-08T05:22:05.206104+00:00",
-   "also_in": [],
-   "seen_count": 1
-  },
-  {
-   "id": "627b2553f5b8e456",
-   "title": "http://animaljam.com: record count not stated in the Snusbase index",
-   "url": "https://snusbase.com/",
-   "summary": "Breach catalogue entry: record count not stated, gaming sector, listed Oct 2020. Snusbase holds the searchable records; this site stores the metadata only.",
-   "source": "Snusbase",
-   "category": "breach",
-   "badge": "Breach catalogue",
-   "date": "2026-12-17T09:14:41.320416+00:00",
-   "cves": [],
-   "first_seen": "2026-11-08T05:22:05.206104+00:00",
    "also_in": [],
    "seen_count": 1
   },
@@ -3500,21 +3919,6 @@
    "seen_count": 1
   },
   {
-   "id": "654955d811495313",
-   "title": "Vortex claims attack on Grifols",
-   "url": "https://www.ransomware.live/group/Vortex",
-   "summary": "Listed on a ransomware group's leak site (ES). This is the group's claim and is not independently verified.",
-   "source": "ransomware.live",
-   "category": "ransomware",
-   "badge": "Dark web listing",
-   "group": "Vortex",
-   "date": "2026-12-17T02:28:03.329510+00:00",
-   "cves": [],
-   "first_seen": "2026-12-17T02:28:03.329510+00:00",
-   "also_in": [],
-   "seen_count": 1
-  },
-  {
    "id": "722236fcbeeddeb1",
    "title": "USN-9877-1: kdcproxy vulnerabilities",
    "url": "https://ubuntu.com/security/notices/USN-9877-1",
@@ -3543,20 +3947,6 @@
    "seen_count": 1
   },
   {
-   "id": "25817a02b56c0938",
-   "title": "US Justice Department confirms cyberattack amid AI hacking wave",
-   "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
-   "summary": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability.",
-   "source": "BleepingComputer",
-   "category": "breach",
-   "date": "2026-12-17T01:34:34+00:00",
-   "cves": [],
-   "brief_tries": 1,
-   "first_seen": "2026-12-17T01:34:34+00:00",
-   "also_in": [],
-   "seen_count": 1
-  },
-  {
    "id": "92d9028502b12919",
    "title": "USN-9875-1: GNU Chess vulnerabilities",
    "url": "https://ubuntu.com/security/notices/USN-9875-1",
@@ -3567,66 +3957,6 @@
    "cves": [],
    "brief_tries": 1,
    "first_seen": "2026-12-17T01:02:16+00:00",
-   "also_in": [],
-   "seen_count": 1
-  },
-  {
-   "id": "8aa02e3fe84075c3",
-   "title": "thegentlemen claims attack on Philippine British Assurance",
-   "url": "https://www.ransomware.live/group/thegentlemen",
-   "summary": "Listed on a ransomware group's leak site (PH). This is the group's claim and is not independently verified.",
-   "source": "ransomware.live",
-   "category": "ransomware",
-   "badge": "Dark web listing",
-   "group": "thegentlemen",
-   "date": "2026-12-17T00:41:13.397879+00:00",
-   "cves": [],
-   "first_seen": "2026-12-17T00:41:13.397879+00:00",
-   "also_in": [],
-   "seen_count": 1
-  },
-  {
-   "id": "353a8d17d2067ce9",
-   "title": "thegentlemen claims attack on The Spine and Orthopedic Center",
-   "url": "https://www.ransomware.live/group/thegentlemen",
-   "summary": "Listed on a ransomware group's leak site (US). This is the group's claim and is not independently verified.",
-   "source": "ransomware.live",
-   "category": "ransomware",
-   "badge": "Dark web listing",
-   "group": "thegentlemen",
-   "date": "2026-12-17T00:40:52.774403+00:00",
-   "cves": [],
-   "first_seen": "2026-12-17T00:40:52.774403+00:00",
-   "also_in": [],
-   "seen_count": 1
-  },
-  {
-   "id": "fb4ca1431ba80eb9",
-   "title": "thegentlemen claims attack on Shock Tech",
-   "url": "https://www.ransomware.live/group/thegentlemen",
-   "summary": "Listed on a ransomware group's leak site (US). This is the group's claim and is not independently verified.",
-   "source": "ransomware.live",
-   "category": "ransomware",
-   "badge": "Dark web listing",
-   "group": "thegentlemen",
-   "date": "2026-12-17T00:40:32.047608+00:00",
-   "cves": [],
-   "first_seen": "2026-12-17T00:40:32.047608+00:00",
-   "also_in": [],
-   "seen_count": 1
-  },
-  {
-   "id": "c5aedee7c8da27d5",
-   "title": "thegentlemen claims attack on Quadient Neopost",
-   "url": "https://www.ransomware.live/group/thegentlemen",
-   "summary": "Listed on a ransomware group's leak site (FR). This is the group's claim and is not independently verified.",
-   "source": "ransomware.live",
-   "category": "ransomware",
-   "badge": "Dark web listing",
-   "group": "thegentlemen",
-   "date": "2026-12-17T00:40:11.168965+00:00",
-   "cves": [],
-   "first_seen": "2026-12-17T00:40:11.168965+00:00",
    "also_in": [],
    "seen_count": 1
   },
@@ -4322,33 +4652,6 @@
    "first_seen": "2026-12-16T16:43:53+00:00",
    "also_in": [],
    "seen_count": 1
-  },
-  {
-   "id": "04404ddf721236e9",
-   "title": "USN-9853-1: Neat VNC vulnerabilities",
-   "url": "https://ubuntu.com/security/notices/USN-9853-1",
-   "summary": "It was discovered that Neat VNC did not properly validate the security type selected by a client. A remote attacker could possibly use this issue to bypass authentication. This issue only affected Ubuntu 22.04 LTS and Ubuntu 24.04 LTS. (CVE-2024-42458) It was discovered that…",
-   "source": "Ubuntu Security Notices",
-   "category": "patch",
-   "date": "2026-12-16T16:36:35+00:00",
-   "cves": [
-    "CVE-2024-42458"
-   ],
-   "first_seen": "2026-12-16T16:36:35+00:00",
-   "also_in": [],
-   "seen_count": 1,
-   "cve_detail": {
-    "CVE-2024-42458": {
-     "epss": 0.0083,
-     "kev": false,
-     "kev_date": null,
-     "cvss": null,
-     "ssvc": "Track"
-    }
-   },
-   "ssvc": "Track",
-   "epss": 0.0083,
-   "exploitation": "none"
   },
   {
    "id": "aeef7136bd17e289",
@@ -5563,214 +5866,6 @@
    },
    "ssvc": "Track",
    "epss": 0.0029,
-   "exploitation": "none"
-  },
-  {
-   "id": "e464c12ae83f97f5",
-   "title": "Chromium CVE-2026-148062: Missing authorization",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148062",
-   "summary": "Information published.",
-   "source": "Microsoft Security Response Center",
-   "category": "patch",
-   "date": "2026-12-16T05:39:30+00:00",
-   "cves": [
-    "CVE-2026-148062"
-   ],
-   "first_seen": "2026-12-15T16:00:00+00:00",
-   "brief_tries": 1,
-   "also_in": [
-    {
-     "source": "Microsoft Security Response Center",
-     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147930"
-    }
-   ],
-   "seen_count": 2,
-   "badge": "Corroborated",
-   "cve_detail": {
-    "CVE-2026-148062": {
-     "epss": 0.0022,
-     "kev": false,
-     "kev_date": null,
-     "cvss": null,
-     "ssvc": "Track"
-    }
-   },
-   "ssvc": "Track",
-   "epss": 0.0022,
-   "exploitation": "none"
-  },
-  {
-   "id": "7ec706425a694976",
-   "title": "Chromium CVE-2026-148052: Use after free",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148052",
-   "summary": "Information published.",
-   "source": "Microsoft Security Response Center",
-   "category": "patch",
-   "date": "2026-12-16T05:39:20+00:00",
-   "cves": [
-    "CVE-2026-148052"
-   ],
-   "first_seen": "2026-12-15T16:00:00+00:00",
-   "brief_tries": 1,
-   "also_in": [
-    {
-     "source": "Microsoft Security Response Center",
-     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147966"
-    }
-   ],
-   "seen_count": 2,
-   "badge": "Corroborated",
-   "cve_detail": {
-    "CVE-2026-148052": {
-     "epss": 0.0042,
-     "kev": false,
-     "kev_date": null,
-     "cvss": null,
-     "ssvc": "Track"
-    }
-   },
-   "ssvc": "Track",
-   "epss": 0.0042,
-   "exploitation": "none"
-  },
-  {
-   "id": "785be3e4c6364307",
-   "title": "Chromium CVE-2026-148026: Incorrect authorization",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148026",
-   "summary": "Information published.",
-   "source": "Microsoft Security Response Center",
-   "category": "patch",
-   "date": "2026-12-16T05:38:31+00:00",
-   "cves": [
-    "CVE-2026-148026"
-   ],
-   "first_seen": "2026-12-15T16:00:00+00:00",
-   "brief_tries": 1,
-   "also_in": [],
-   "seen_count": 1,
-   "cve_detail": {
-    "CVE-2026-148026": {
-     "epss": 0.0026,
-     "kev": false,
-     "kev_date": null,
-     "cvss": null,
-     "ssvc": "Track"
-    }
-   },
-   "ssvc": "Track",
-   "epss": 0.0026,
-   "exploitation": "none"
-  },
-  {
-   "id": "0e3d7c3b953dbe37",
-   "title": "Chromium CVE-2026-148024: Security issue",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148024",
-   "summary": "Information published.",
-   "source": "Microsoft Security Response Center",
-   "category": "patch",
-   "date": "2026-12-16T05:38:04+00:00",
-   "cves": [
-    "CVE-2026-148024"
-   ],
-   "first_seen": "2026-12-15T16:00:00+00:00",
-   "brief_tries": 1,
-   "also_in": [],
-   "seen_count": 1,
-   "cve_detail": {
-    "CVE-2026-148024": {
-     "epss": 0.0048,
-     "kev": false,
-     "kev_date": null,
-     "cvss": null,
-     "ssvc": "Track"
-    }
-   },
-   "ssvc": "Track",
-   "epss": 0.0048,
-   "exploitation": "none"
-  },
-  {
-   "id": "d2a16ffc9200e254",
-   "title": "Chromium CVE-2026-147984: Out of bounds read",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147984",
-   "summary": "Information published.",
-   "source": "Microsoft Security Response Center",
-   "category": "patch",
-   "date": "2026-12-16T05:37:59+00:00",
-   "cves": [
-    "CVE-2026-147984"
-   ],
-   "first_seen": "2026-12-15T16:00:00+00:00",
-   "brief_tries": 1,
-   "also_in": [],
-   "seen_count": 1,
-   "cve_detail": {
-    "CVE-2026-147984": {
-     "epss": 0.0044,
-     "kev": false,
-     "kev_date": null,
-     "cvss": null,
-     "ssvc": "Track"
-    }
-   },
-   "ssvc": "Track",
-   "epss": 0.0044,
-   "exploitation": "none"
-  },
-  {
-   "id": "715e2eabfe264812",
-   "title": "Chromium CVE-2026-147931: Buffer overflow",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147931",
-   "summary": "Information published.",
-   "source": "Microsoft Security Response Center",
-   "category": "patch",
-   "date": "2026-12-16T05:37:44+00:00",
-   "cves": [
-    "CVE-2026-147931"
-   ],
-   "first_seen": "2026-12-15T16:00:00+00:00",
-   "brief_tries": 1,
-   "also_in": [],
-   "seen_count": 1,
-   "cve_detail": {
-    "CVE-2026-147931": {
-     "epss": 0.0044,
-     "kev": false,
-     "kev_date": null,
-     "cvss": null,
-     "ssvc": "Track"
-    }
-   },
-   "ssvc": "Track",
-   "epss": 0.0044,
-   "exploitation": "none"
-  },
-  {
-   "id": "a703b4318cf050a1",
-   "title": "Chromium CVE-2026-147903: Use of released resource",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147903",
-   "summary": "Information published.",
-   "source": "Microsoft Security Response Center",
-   "category": "patch",
-   "date": "2026-12-16T05:37:30+00:00",
-   "cves": [
-    "CVE-2026-147903"
-   ],
-   "first_seen": "2026-12-15T16:00:00+00:00",
-   "brief_tries": 1,
-   "also_in": [],
-   "seen_count": 1,
-   "cve_detail": {
-    "CVE-2026-147903": {
-     "epss": 0.0027,
-     "kev": false,
-     "kev_date": null,
-     "cvss": null,
-     "ssvc": "Track"
-    }
-   },
-   "ssvc": "Track",
-   "epss": 0.0027,
    "exploitation": "none"
   },
   {
@@ -7917,19 +8012,6 @@
    "exploitation": "none"
   },
   {
-   "id": "8f45aca524f8c859",
-   "title": "The CISO agenda for 2027: More technology, more accountability, and no room for complacency",
-   "url": "https://www.scworld.com/feature/the-ciso-agenda-for-2027-more-technology-more-accountability-and-no-room-for-complacency",
-   "summary": "What the Q4 2026 CISO Top 10 priorities reveal about the evolving demands of cybersecurity leadership and where security leaders should focus in the year ahead.",
-   "source": "SC Media",
-   "category": "threat",
-   "date": "2026-12-15T12:00:00+00:00",
-   "cves": [],
-   "first_seen": "2026-12-15T12:00:00+00:00",
-   "also_in": [],
-   "seen_count": 1
-  },
-  {
    "id": "0775052771dda42b",
    "title": "Webinar Today: Testing and Verifying AI Agents",
    "url": "https://www.securityweek.com/webinar-today-testing-and-verifying-ai-agents/",
@@ -8252,20 +8334,6 @@
    "date": "2026-12-15T05:00:54+00:00",
    "cves": [],
    "first_seen": "2026-12-15T05:00:54+00:00",
-   "also_in": [],
-   "seen_count": 1,
-   "brief_tries": 1
-  },
-  {
-   "id": "7c29bee327ddd149",
-   "title": "CISA faces oversight concerns regarding tool deployment",
-   "url": "https://www.scworld.com/brief/cisa-faces-oversight-concerns-regarding-tool-deployment",
-   "summary": "The Cybersecurity and Infrastructure Security Agency failed to fully test essential cybersecurity tools before deploying them across 96 federal agencies, according to a recent report from the Department of Homeland Security Office of Inspector General, with further coverage…",
-   "source": "SC Media",
-   "category": "threat",
-   "date": "2026-12-15T02:29:12+00:00",
-   "cves": [],
-   "first_seen": "2026-12-15T02:29:12+00:00",
    "also_in": [],
    "seen_count": 1,
    "brief_tries": 1
@@ -10314,19 +10382,6 @@
    "seen_count": 1
   },
   {
-   "id": "1813dcd8035c312f",
-   "title": "SinCity Hosting experienced a data breach. Did its customers ever read the fine print? (1)",
-   "url": "https://databreaches.net/2026/12/11/sincity-hosting-experienced-a-data-breach-did-its-customers-ever-read-the-fine-print/",
-   "summary": "A small hosting provider was hacked. Will they be notifying regulators in Austria, Romania, and the U.S.? Did their customers ever read their data privacy and security policy before signing up? Sincity Hosting LLC is a small hosting provider operated by Cornel-Ilarie Munteanu.…",
-   "source": "DataBreaches.net",
-   "category": "breach",
-   "date": "2026-12-11T12:10:12+00:00",
-   "cves": [],
-   "first_seen": "2026-12-11T12:10:12+00:00",
-   "also_in": [],
-   "seen_count": 1
-  },
-  {
    "id": "b4969d4266856b28",
    "title": "Stealing Cryptocurrency Using Look-Alike Addresses",
    "url": "https://www.schneier.com/blog/archives/2026/12/stealing-cryptocurrency-using-look-alike-addresses.html",
@@ -11376,6 +11431,7 @@
     "CVE-2026-145705"
    ],
    "first_seen": "2026-12-10T00:22:19+00:00",
+   "kev": true,
    "also_in": [],
    "seen_count": 1,
    "cve_detail": {
@@ -11397,7 +11453,6 @@
    "ssvc": "Attend",
    "epss": 0.998,
    "exploitation": "active",
-   "kev": true,
    "badge": "Actively exploited"
   },
   {
@@ -11501,32 +11556,28 @@
    "seen_count": 1
   },
   {
-   "id": "1fef4b1b00e598fe",
-   "title": "CVE-2026-0335 Idira PAM Self-Hosted- Digital Vault: Improper Authorization Vulnerability (Severity: MEDIUM)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0335",
+   "id": "734743633312119a",
+   "title": "CVE-2026-0334 Idira PAM Self-Hosted - Digital Vault: Improper Authorization Vulnerability in PKI Implementation (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0334",
    "summary": "",
    "source": "Palo Alto Advisories",
    "category": "vuln",
    "date": "2026-12-09T22:20:00+00:00",
    "cves": [
-    "CVE-2026-0335"
+    "CVE-2026-0334"
    ],
    "first_seen": "2026-12-09T22:20:00+00:00",
    "also_in": [
     {
      "source": "Palo Alto Advisories",
-     "url": "https://security.paloaltonetworks.com/CVE-2026-0339"
-    },
-    {
-     "source": "Palo Alto Advisories",
-     "url": "https://security.paloaltonetworks.com/CVE-2026-0334"
+     "url": "https://security.paloaltonetworks.com/CVE-2026-0335"
     }
    ],
-   "seen_count": 3,
+   "seen_count": 2,
    "badge": "Corroborated",
    "cve_detail": {
-    "CVE-2026-0335": {
-     "epss": 0.0061,
+    "CVE-2026-0334": {
+     "epss": 0.0032,
      "kev": false,
      "kev_date": null,
      "cvss": null,
@@ -11534,7 +11585,7 @@
     }
    },
    "ssvc": "Track",
-   "epss": 0.0061,
+   "epss": 0.0032,
    "exploitation": "none"
   },
   {
@@ -11616,113 +11667,6 @@
    },
    "ssvc": "Track",
    "epss": 0.007,
-   "exploitation": "none"
-  },
-  {
-   "id": "c0c9c279869ba28f",
-   "title": "PAN-SA-2026-0016 Chromium: Monthly Vulnerability Update (December 2026) (Severity: HIGH)",
-   "url": "https://security.paloaltonetworks.com/PAN-SA-2026-0016",
-   "summary": "",
-   "source": "Palo Alto Advisories",
-   "category": "vuln",
-   "date": "2026-12-09T22:20:00+00:00",
-   "cves": [],
-   "first_seen": "2026-12-09T22:20:00+00:00",
-   "also_in": [],
-   "seen_count": 1
-  },
-  {
-   "id": "94453dbc1daeffc0",
-   "title": "CVE-2026-0341 Idira Secrets Manager: Improper Check for Unusual or Exceptional Conditions Vulnerability (Severity: MEDIUM)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0341",
-   "summary": "",
-   "source": "Palo Alto Advisories",
-   "category": "vuln",
-   "date": "2026-12-09T22:20:00+00:00",
-   "cves": [
-    "CVE-2026-0341"
-   ],
-   "first_seen": "2026-12-09T22:20:00+00:00",
-   "also_in": [],
-   "seen_count": 1,
-   "cve_detail": {
-    "CVE-2026-0341": {
-     "epss": 0.0052,
-     "kev": false,
-     "kev_date": null,
-     "cvss": null,
-     "ssvc": "Track"
-    }
-   },
-   "ssvc": "Track",
-   "epss": 0.0052,
-   "exploitation": "none"
-  },
-  {
-   "id": "e6a88c7fc517bcad",
-   "title": "CVE-2026-0332 Idira PAM Self-Hosted: Session Fixation Vulnerability in SAML Login (Severity: MEDIUM)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0332",
-   "summary": "",
-   "source": "Palo Alto Advisories",
-   "category": "vuln",
-   "date": "2026-12-09T22:20:00+00:00",
-   "cves": [
-    "CVE-2026-0332"
-   ],
-   "first_seen": "2026-12-09T22:20:00+00:00",
-   "also_in": [],
-   "seen_count": 1,
-   "cve_detail": {
-    "CVE-2026-0332": {
-     "epss": 0.0077,
-     "kev": false,
-     "kev_date": null,
-     "cvss": null,
-     "ssvc": "Track"
-    }
-   },
-   "ssvc": "Track",
-   "epss": 0.0077,
-   "exploitation": "none"
-  },
-  {
-   "id": "ab24608abde8fb1d",
-   "title": "Advocates press Congress to include Stop CSAM Act in defense bill",
-   "url": "https://cyberscoop.com/stop-csam-act-ndaa-encryption-section-230-hawley-durbin/",
-   "summary": "The bill would allow lawsuits against other social media sites when users post or share child sexual assault material. Digital rights groups say it will weaken encryption.",
-   "source": "CyberScoop",
-   "category": "threat",
-   "date": "2026-12-09T22:19:22+00:00",
-   "cves": [],
-   "first_seen": "2026-12-09T22:19:22+00:00",
-   "also_in": [],
-   "seen_count": 1
-  },
-  {
-   "id": "51398c09dba02687",
-   "title": "Attackers Target Critical Ivanti ITSM Vulnerability After Disclosure",
-   "url": "https://securityaffairs.com/205120/hacking/attackers-target-critical-ivanti-itsm-vulnerability-after-disclosure.html",
-   "summary": "Attackers attempt to exploit a critical Ivanti ITSM flaw (CVE-2026-126124), prompting warnings to patch and check for suspicious activity. Ivanti ‘s critical vulnerability CVE-2026-126124 is already facing exploitation attempts. Threat intelligence firm Previdian reports that…",
-   "source": "Security Affairs",
-   "category": "exploit",
-   "date": "2026-12-09T22:02:18+00:00",
-   "cves": [
-    "CVE-2026-126124"
-   ],
-   "first_seen": "2026-12-09T22:02:18+00:00",
-   "also_in": [],
-   "seen_count": 1,
-   "cve_detail": {
-    "CVE-2026-126124": {
-     "epss": 0.0386,
-     "kev": false,
-     "kev_date": null,
-     "cvss": null,
-     "ssvc": "Track"
-    }
-   },
-   "ssvc": "Track",
-   "epss": 0.0386,
    "exploitation": "none"
   }
  ]
